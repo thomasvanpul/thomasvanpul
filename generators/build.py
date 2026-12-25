@@ -279,6 +279,7 @@ def _render_readme(data: dict, filenames: dict[str, str]) -> str:
         hero_picture(urls, corridor.ALT[content.HERO_PICK]), "",
         f"# {content.NAME}", "",
         content.LINE, "",
+        content.CASE_PAGE_LINKS, "",
         content.FOOTER_LINKS, "",
     ])
 

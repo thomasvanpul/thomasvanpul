@@ -227,6 +227,15 @@ FOOTER_LINKS = (
     "[linkedin.com/in/vanpulthomas](https://www.linkedin.com/in/vanpulthomas)"
 )
 
+# Names rest on verified Verified-Claims rows: bb-uplyft, num-headline,
+# icss-strum-booms. Atrium has neither a verified row nor a case page.
+CASE_PAGE_LINKS = (
+    "Case pages: "
+    "[BlueBand](https://www.thomasvp.com/work/blueband) &nbsp;·&nbsp; "
+    "[Numeris](https://www.thomasvp.com/work/numeris) &nbsp;·&nbsp; "
+    "[Project Svarog](https://www.thomasvp.com/work/svarog)"
+)
+
 # Showroom sources, keyed by featured repo name. `cols` sets the halftone
 # grid width and therefore the asset size; `crop` trims the render to a wide
 # band around the product before reduction. Only public, already-committed

@@ -9,4 +9,6 @@
 
 Design Engineering at Imperial College London.
 
+Case pages: [BlueBand](https://www.thomasvp.com/work/blueband) &nbsp;·&nbsp; [Numeris](https://www.thomasvp.com/work/numeris) &nbsp;·&nbsp; [Project Svarog](https://www.thomasvp.com/work/svarog)
+
 [thomasvp.com](https://thomasvp.com) &nbsp;·&nbsp; [linkedin.com/in/vanpulthomas](https://www.linkedin.com/in/vanpulthomas)
