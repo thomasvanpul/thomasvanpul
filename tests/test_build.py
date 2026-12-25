@@ -386,6 +386,8 @@ def test_the_page_carries_its_text_as_text(tmp_path):
     assert content.LINE in readme
     for link in ("https://thomasvp.com", "linkedin.com/in/vanpulthomas"):
         assert link in readme, f"{link!r} is not on the page"
+    for slug in ("blueband", "numeris", "svarog"):
+        assert f"](https://www.thomasvp.com/work/{slug})" in readme
     # 2026-11-09: the personal email and the "I build hardware..." sentence
     # were removed because Atlas/Verified-Claims has no verified row for them.
     assert "@gmail.com" not in readme
